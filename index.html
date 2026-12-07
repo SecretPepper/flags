@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Guess the Flag</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d14">
+  <meta name="description" content="Guess the Flag: Level 10, name every flag in the world from memory.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Color+Emoji&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <header class="top">
+      <div class="logo"><i class="emoji">🚩</i><span>Guess the <b>Flag</b></span></div>
+      <button class="ib" id="theme" aria-label="Toggle light and dark theme">Theme</button>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="card">
+      <p class="eyebrow">Level 10 · Impossible</p>
+      <h1>Name <em>every flag</em> in the world.</h1>
+      <p class="sub">Every country and territory, no choices and no hints. Type the name before the clock runs out.</p>
+
+      <div class="lab"><span>The challenge</span></div>
+      <div class="info" id="info"></div>
+
+      <div class="lab"><span>Mode</span></div>
+      <div class="seg" id="modes"></div>
+
+      <div class="lab"><span>Regions</span></div>
+      <div class="chips" id="regs"></div>
+
+      <button class="go" id="start">Start game</button>
+      <p class="best" id="best"></p>
+    </section>
+
+    <!-- GAME -->
+    <section id="game" class="card hidden">
+      <div class="hud">
+        <span class="pill lvl" id="h0"></span>
+        <span class="pill" id="h1"></span>
+        <span class="pill" id="h2"></span>
+        <span class="pill" id="h3"></span>
+      </div>
+      <div class="bar"><i id="qbar"></i></div>
+      <div class="stage"><div class="flag emoji" id="flag"></div></div>
+      <form class="typ" id="typ" autocomplete="off">
+        <input id="inp" placeholder="Type the country name…" autocapitalize="off" spellcheck="false">
+        <button>Go</button>
+      </form>
+      <div class="foot">
+        <span class="msg" id="msg"></span>
+        <span class="actions"><button class="chip" id="skip">Skip</button></span>
+      </div>
+    </section>
+
+    <!-- END -->
+    <section id="end" class="card hidden end">
+      <p class="eyebrow" id="eT"></p>
+      <div class="big" id="eS">0</div>
+      <div class="rank" id="eR"></div>
+      <p class="sub" id="eN"></p>
+      <div class="g3" id="eG"></div>
+      <div id="mw" class="review">
+        <div class="lab"><span>Review these flags</span></div>
+        <div class="miss" id="miss"></div>
+      </div>
+      <button class="go" id="again">Play again</button>
+      <button class="gh" id="menu">Change settings</button>
+    </section>
+
+    <footer class="foot-note">Guess the Flag</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
